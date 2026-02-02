@@ -1,0 +1,6 @@
+@OpcUaClient_HostAddress = http://localhost:5267
+
+GET {{OpcUaClient_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
